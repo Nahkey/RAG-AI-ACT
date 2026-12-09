@@ -1,0 +1,10 @@
+# Local configuration (may contain API keys); .env.example is the template
+.env
+
+# Generated
+index/
+__pycache__/
+
+# Environment / IDE
+.venv/
+.idea/

@@ -1,0 +1,9 @@
+[project]
+name = "rag-ai-act"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "openai>=1.40",
+    "numpy>=1.26",
+    "python-dotenv>=1.0",
+]
